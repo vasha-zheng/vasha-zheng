@@ -11,13 +11,11 @@
 ### 👨‍💻 About Me
 
 - 💬 Ask me anything you want!
-- 📫 My blog: [https://blog.csdn.net/plazyj](https://blog.csdn.net/plazyj)
-- 🌐 My Gitee: [https://gitee.com/lkyzhengyj/](https://gitee.com/lkyzhengyj/)
 - 📝 How to reach me: **yingjunzheng@outlook.com**
 - 🚴 GIANT ATX810
 
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yingjun-zheng&theme=radical" alt="streak graph" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vasha-zheng&theme=radical" alt="streak graph" />
 </div>
