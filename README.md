@@ -11,7 +11,7 @@
 ### 👨‍💻 About Me
 
 - 💬 Ask me anything you want!
-- 📝 How to reach me: **yingjunzheng@outlook.com**
+- 📝 How to reach me: **yingjunzheng@gmail.com**
 - 🚴 GIANT ATX810
 
 ### 📊 GitHub Stats
