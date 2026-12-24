@@ -11,7 +11,7 @@
 ### 👨‍💻 About Me
 
 - 💬 Ask me anything you want!
-- 📝 How to reach me: **vasha-zheng@gmail.com**
+- 📝 How to reach me: **vashazheng@gmail.com**
 - 🚴 GIANT ATX810
 
 ### 📊 GitHub Stats
